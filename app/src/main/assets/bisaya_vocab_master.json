@@ -1,0 +1,274 @@
+[
+  {
+    "Tagalog": "kumusta",
+    "Bisaya": "kamusta",
+    "English_Meaning": "how are you?",
+    "Example_Bisaya": "Kamusta ka karon?",
+    "Example_English": "How are you now?",
+    "Example_Tagalog": "Kumusta ka ngayon?"
+  },
+  {
+    "Tagalog": "salamat",
+    "Bisaya": "salamat",
+    "English_Meaning": "thank you",
+    "Example_Bisaya": "Salamat sa tabang.",
+    "Example_English": "Thank you for the help.",
+    "Example_Tagalog": "Salamat sa tulong."
+  },
+  {
+    "Tagalog": "paki-usap / paki-",
+    "Bisaya": "palihug",
+    "English_Meaning": "please",
+    "Example_Bisaya": "Palihug ko ug tubig.",
+    "Example_English": "Please give me water.",
+    "Example_Tagalog": "Pakiusap mo ako ng tubig."
+  },
+  {
+    "Tagalog": "oo",
+    "Bisaya": "oo",
+    "English_Meaning": "yes",
+    "Example_Bisaya": "Oo, maayo ko.",
+    "Example_English": "Yes, I'm fine.",
+    "Example_Tagalog": "Oo, mabuti ako."
+  },
+  {
+    "Tagalog": "hindi",
+    "Bisaya": "dili",
+    "English_Meaning": "no; not",
+    "Example_Bisaya": "Dili ko gusto.",
+    "Example_English": "I do not want it.",
+    "Example_Tagalog": "Hindi ko gusto ito."
+  },
+  {
+    "Tagalog": "saan",
+    "Bisaya": "asa",
+    "English_Meaning": "where",
+    "Example_Bisaya": "Asa ka paingon?",
+    "Example_English": "Where are you going?",
+    "Example_Tagalog": "Saan ka pupunta?"
+  },
+  {
+    "Tagalog": "ano",
+    "Bisaya": "unsa",
+    "English_Meaning": "what",
+    "Example_Bisaya": "Unsa imong pangalan?",
+    "Example_English": "What is your name?",
+    "Example_Tagalog": "Ano ang pangalan mo?"
+  },
+  {
+    "Tagalog": "kailan",
+    "Bisaya": "kanus-a",
+    "English_Meaning": "when",
+    "Example_Bisaya": "Kanus-a ka moabot?",
+    "Example_English": "When will you arrive?",
+    "Example_Tagalog": "Kailan ka darating?"
+  },
+  {
+    "Tagalog": "sino",
+    "Bisaya": "kinsa",
+    "English_Meaning": "who",
+    "Example_Bisaya": "Kinsa siya?",
+    "Example_English": "Who is he/she?",
+    "Example_Tagalog": "Sino siya?"
+  },
+  {
+    "Tagalog": "bakit",
+    "Bisaya": "ngano/nganong",
+    "English_Meaning": "why; because",
+    "Example_Bisaya": "Ngano ka malipay?",
+    "Example_English": "Why are you happy?",
+    "Example_Tagalog": "Bakit ka masaya?"
+  },
+  {
+    "Tagalog": "lamang",
+    "Bisaya": "ra",
+    "English_Meaning": "only; just",
+    "Example_Bisaya": "Usa ra ang akong kwarta.",
+    "Example_English": "I only have one peso.",
+    "Example_Tagalog": "Isa lang ang pera ko."
+  },
+  {
+    "Tagalog": "ngunit",
+    "Bisaya": "pero",
+    "English_Meaning": "but",
+    "Example_Bisaya": "Gusto ko, pero busy ko.",
+    "Example_English": "I want to, but I'm busy.",
+    "Example_Tagalog": "Gusto ko, ngunit abala ako."
+  },
+  {
+    "Tagalog": "kahit",
+    "Bisaya": "bisan",
+    "English_Meaning": "even; although",
+    "Example_Bisaya": "Bisan uga, molutaw gihapon.",
+    "Example_English": "Even if it's dry, it still floats.",
+    "Example_Tagalog": "Kahit tuyo, lumulutang pa rin."
+  },
+  {
+    "Tagalog": "nga",
+    "Bisaya": "gani",
+    "English_Meaning": "indeed; even",
+    "Example_Bisaya": "Gani siya nanganak diri.",
+    "Example_English": "She indeed gave birth here.",
+    "Example_Tagalog": "Nga ba siya nanganak dito?"
+  },
+  {
+    "Tagalog": "unya",
+    "Bisaya": "unya/dayon",
+    "English_Meaning": "later; afterwards / straight ahead; to proceed",
+    "Example_Bisaya": "Unya ta magkita.",
+    "Example_English": "Let's meet later.",
+    "Example_Tagalog": "Tayo na lang magkita mamaya."
+  },
+  {
+    "Tagalog": "ngayon",
+    "Bisaya": "karon",
+    "English_Meaning": "now",
+    "Example_Bisaya": "Karon ko kaon.",
+    "Example_English": "I will eat now.",
+    "Example_Tagalog": "Ngayon ako kakain."
+  },
+  {
+    "Tagalog": "rin/na rin",
+    "Bisaya": "man",
+    "English_Meaning": "also; too; indeed",
+    "Example_Bisaya": "Gutom man pud ko.",
+    "Example_English": "I'm hungry too.",
+    "Example_Tagalog": "Gutom din ako."
+  },
+  {
+    "Tagalog": "ako",
+    "Bisaya": "ako",
+    "English_Meaning": "I; me",
+    "Example_Bisaya": "Ako ang magbantay.",
+    "Example_English": "I will watch.",
+    "Example_Tagalog": "Ako ang magbabantay."
+  },
+  {
+    "Tagalog": "ikaw/ka",
+    "Bisaya": "ikaw/ka",
+    "English_Meaning": "you (singular)",
+    "Example_Bisaya": "Ikaw ang sunod.",
+    "Example_English": "You are next.",
+    "Example_Tagalog": "Ikaw ang susunod."
+  },
+  {
+    "Tagalog": "siya",
+    "Bisaya": "siya",
+    "English_Meaning": "he; she; it",
+    "Example_Bisaya": "Siya ang nanalo.",
+    "Example_English": "He/She won.",
+    "Example_Tagalog": "Siya ang nanalo."
+  },
+  {
+    "Tagalog": "tayo",
+    "Bisaya": "kita",
+    "English_Meaning": "we (inclusive)",
+    "Example_Bisaya": "Kita magkuyog.",
+    "Example_English": "We will go together.",
+    "Example_Tagalog": "Tayo ay pupunta nang sama-sama."
+  },
+  {
+    "Tagalog": "kami",
+    "Bisaya": "kami",
+    "English_Meaning": "we (exclusive)",
+    "Example_Bisaya": "Kami na ang hora.",
+    "Example_English": "We (exclusive) will take care.",
+    "Example_Tagalog": "Kami na ang bahala."
+  },
+  {
+    "Tagalog": "kayo",
+    "Bisaya": "kamo",
+    "English_Meaning": "you (plural)",
+    "Example_Bisaya": "Kamo magsugod.",
+    "Example_English": "You all start.",
+    "Example_Tagalog": "Kayo ay magsimula."
+  },
+  {
+    "Tagalog": "sila",
+    "Bisaya": "sila",
+    "English_Meaning": "they",
+    "Example_Bisaya": "Sila moadto.",
+    "Example_English": "They will go.",
+    "Example_Tagalog": "Sila ay pupunta."
+  },
+  {
+    "Tagalog": "isa",
+    "Bisaya": "usa",
+    "English_Meaning": "one",
+    "Example_Bisaya": "Usa lang ka kutsara.",
+    "Example_English": "Just one spoon.",
+    "Example_Tagalog": "Isang kutsara lang."
+  },
+  {
+    "Tagalog": "dalawa",
+    "Bisaya": "duha",
+    "English_Meaning": "two",
+    "Example_Bisaya": "Duha ka libro.",
+    "Example_English": "Two books.",
+    "Example_Tagalog": "Dalawang libro."
+  },
+  {
+    "Tagalog": "tatlo",
+    "Bisaya": "tulo",
+    "English_Meaning": "three",
+    "Example_Bisaya": "Tulo ka adlaw.",
+    "Example_English": "Three days.",
+    "Example_Tagalog": "Tatlong araw."
+  },
+  {
+    "Tagalog": "apat",
+    "Bisaya": "upat",
+    "English_Meaning": "four",
+    "Example_Bisaya": "Upat ka isda.",
+    "Example_English": "Four fish.",
+    "Example_Tagalog": "Apat na isda."
+  },
+  {
+    "Tagalog": "lima",
+    "Bisaya": "lima",
+    "English_Meaning": "five",
+    "Example_Bisaya": "Lima ka minuto.",
+    "Example_English": "Five minutes.",
+    "Example_Tagalog": "Limang minuto."
+  },
+  {
+    "Tagalog": "anim",
+    "Bisaya": "unom",
+    "English_Meaning": "six",
+    "Example_Bisaya": "Unom ka buwan.",
+    "Example_English": "Six months.",
+    "Example_Tagalog": "Anim na buwan."
+  },
+  {
+    "Tagalog": "pito",
+    "Bisaya": "pito",
+    "English_Meaning": "seven",
+    "Example_Bisaya": "Pito ka tuig.",
+    "Example_English": "Seven years.",
+    "Example_Tagalog": "Pito na taon."
+  },
+  {
+    "Tagalog": "walo",
+    "Bisaya": "walo",
+    "English_Meaning": "eight",
+    "Example_Bisaya": "Walo ka silid.",
+    "Example_English": "Eight rooms.",
+    "Example_Tagalog": "Walong kwarto."
+  },
+  {
+    "Tagalog": "siyam",
+    "Bisaya": "siyam",
+    "English_Meaning": "nine",
+    "Example_Bisaya": "Siyam ka estudyante.",
+    "Example_English": "Nine students.",
+    "Example_Tagalog": "Siyam na estudyante."
+  },
+  {
+    "Tagalog": "sampu",
+    "Bisaya": "napulo",
+    "English_Meaning": "ten",
+    "Example_Bisaya": "Napulo ka itlog.",
+    "Example_English": "Ten eggs.",
+    "Example_Tagalog": "Sampung itlog."
+  }
+]
