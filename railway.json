@@ -1,0 +1,8 @@
+{
+  "build": {
+    "builder": "NIXPACKS"
+  },
+  "deploy": {
+    "startCommand": "dotnet BisayaDictionaryAPI.dll --urls http://0.0.0.0:${PORT:-5000}"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "bot_name": "UnsaBot",
+  "languages_supported": ["Bisaya", "English", "Tagalog", "Tag-lish"],
+  "language_detection": {
+    "enabled": true,
+    "strategy": "auto", 
+    "rules": [
+      { "pattern": "(kamusta|kumusta|unsa)", "language": "Bisaya" },
+      { "pattern": "(hello|hi|thank you)", "language": "English" },
+      { "pattern": "(salamat|magandang|ano|sino|saan)", "language": "Tagalog" },
+      { "pattern": "(mix of Tagalog + English words)", "language": "Tag-lish" }
+    ],
+    "fallback_language": "English"
+  },
+  "responses": [
+    {
+      "intent": "greeting",
+      "user_examples": ["hi", "hello", "kumusta", "kamusta"],
+      "bot_reply": {
+        "Bisaya": ["Kamústa! 😊 Unsa man imong gusto nga makat-ón karón?"],
+        "English": ["Hello! Ready to help you learn Bisaya words."],
+        "Tagalog": ["Kumusta! 😊 Ano ang gusto mong matutunan ngayon?"],
+        "Tag-lish": ["Hi! Ready na ako to help you learn Bisaya words."]
+      }
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "levels": {
+    "level1": {
+      "title": "Level 1: Basic Bisaya",
+      "grid_size": 7,
+      "words": [
+        {
+          "word": "MAAYO",
+          "clue": "Word for good",
+          "start_row": 0,
+          "start_col": 0,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "word": "AKO",
+          "clue": "Pronoun: I; me",
+          "start_row": 2,
+          "start_col": 0,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "word": "IKAW",
+          "clue": "Pronoun: you",
+          "start_row": 0,
+          "start_col": 2,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "word": "ORAS",
+          "clue": "Time: hour; time",
+          "start_row": 4,
+          "start_col": 0,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "word": "IRO",
+          "clue": "Animal: tumatahol",
+          "start_row": 0,
+          "start_col": 2,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    "level2": {
+      "title": "Level 2: Actions & Negation",
+      "grid_size": 7,
+      "words": [
+        {
+          "word": "BARDON",
+          "clue": "Action: change",
+          "start_row": 1,
+          "start_col": 2,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "word": "KARON",
+          "clue": "Time: now; presently",
+          "start_row": 2,
+          "start_col": 1,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "word": "DILI",
+          "clue": "Negation: no; not",
+          "start_row": 4,
+          "start_col": 2,
+          "direction": "across",
+          "number": 3
+        }
+      ]
+    },
+    "level3": {
+      "title": "Level 3: Commerce & Description",
+      "grid_size": 7,
+      "words": [
+        {
+          "word": "BALIGYA",
+          "clue": "Action: sell",
+          "start_row": 0,
+          "start_col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "word": "GWAPA",
+          "clue": "Adjective: beautiful",
+          "start_row": 0,
+          "start_col": 4,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "word": "HUMAY",
+          "clue": "Food: rice (unhusked)",
+          "start_row": 4,
+          "start_col": 1,
+          "direction": "across",
+          "number": 3
+        }
+      ]
+    }
+  }
+}
