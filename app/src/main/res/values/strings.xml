@@ -1,3 +1,6 @@
 <resources>
     <string name="app_name">Bisaya dictionary</string>
+    <string name="unsabot_title">UnsaBot</string>
+    <string name="type_message_hint">Type your message here...</string>
+    <string name="send_message_desc">Send Message</string>
 </resources>

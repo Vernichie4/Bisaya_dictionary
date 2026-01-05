@@ -1,82 +1,150 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:padding="16dp"
-    android:layout_marginVertical="8dp"
-    android:background="@drawable/rounded_corner"
-    android:orientation="vertical"
     android:layout_width="match_parent"
-    android:layout_height="wrap_content">
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="8dp"
+    android:layout_marginVertical="6dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    app:cardBackgroundColor="@color/white"
+    app:cardUseCompatPadding="true">
 
-    <TextView
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        tools:text="noun"
-        android:textStyle="bold"
-        android:textSize="20sp"
-        android:textColor="@color/bisayacolor"
-        android:id="@+id/part_of_speech_textview"/>
-    
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
-        android:textStyle="bold"
-        android:text="Definitions :"
-        android:textSize="16sp"/>
+        android:orientation="vertical"
+        android:padding="16dp">
 
-        
+        <!-- Word Header with Speak Button -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
 
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
 
-    
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        tools:text="1 definition \n \n \nnigga  \n \nnigga"
-        android:id="@+id/definitions_textview" />
+                <TextView
+                    android:id="@+id/bisaya_word_textview"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/bisayacolor"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    tools:text="Kamusta" />
 
+                <!-- Part of Speech Badge -->
+                <TextView
+                    android:id="@+id/part_of_speech_textview"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:background="@drawable/rounded_corner_part_of_speech"
+                    android:paddingHorizontal="8dp"
+                    android:paddingVertical="2dp"
+                    android:textColor="@color/white"
+                    android:textSize="12sp"
+                    android:textStyle="italic"
+                    tools:text="noun" />
+            </LinearLayout>
 
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
-        android:textStyle="bold"
-        android:text="Synonyms :"
-        android:textSize="16sp"
-    android:id="@+id/Synonyms_title_textview" />
+            <!-- Speak Button -->
+            <ImageButton
+                android:id="@+id/speak_button"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Speak Bisaya Word"
+                android:scaleType="centerInside"
+                android:src="@drawable/speakmic" />
+        </LinearLayout>
 
+        <!-- Definitions Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Definitions"
+            android:textColor="@color/text_header"
+            android:textSize="16sp"
+            android:textStyle="bold" />
 
+        <TextView
+            android:id="@+id/definitions_textview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/text_body"
+            android:textSize="14sp"
+            android:lineSpacingExtra="4dp"
+            tools:text="1. A formal greeting.\n2. A way to ask how someone is." />
 
+        <!-- Synonyms Section -->
+        <LinearLayout
+            android:id="@+id/synonymsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical"
+            android:visibility="gone">
 
+            <TextView
+                android:id="@+id/Synonyms_title_textview"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Synonyms"
+                android:textColor="@color/text_header"
+                android:textSize="16sp"
+                android:textStyle="bold" />
 
+            <TextView
+                android:id="@+id/Synonyms_textview"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="@color/bisayacolor"
+                android:textSize="14sp"
+                android:textStyle="italic"
+                android:lineSpacingExtra="2dp"
+                tools:text="Greetings, Hello" />
+        </LinearLayout>
 
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        tools:text="1 definition \n \n \nnigga  \n \nnigga"
-        android:id="@+id/Synonyms_textview" />
+        <!-- Antonyms Section -->
+        <LinearLayout
+            android:id="@+id/antonymsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical"
+            android:visibility="gone">
 
+            <TextView
+                android:id="@+id/Antonyms_title_textview"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Antonyms"
+                android:textColor="@color/text_header"
+                android:textSize="16sp"
+                android:textStyle="bold" />
 
+            <TextView
+                android:id="@+id/Antonyms_textview"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="@color/text_body"
+                android:textSize="14sp"
+                android:lineSpacingExtra="2dp"
+                tools:text="Goodbye, Farewell" />
+        </LinearLayout>
 
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
-        android:textStyle="bold"
-        android:text="Antonyms :"
-        android:textSize="16sp"
-        android:id="@+id/Antonyms_title_textview" />
+    </LinearLayout>
 
-
-
-
-
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        tools:text="1 definition \n \n \nnigga  \n \nnigga"
-        android:id="@+id/Antonyms_textview" />
-
-
-
-</LinearLayout>
+</androidx.cardview.widget.CardView>
